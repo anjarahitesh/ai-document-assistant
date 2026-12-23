@@ -1,0 +1,61 @@
+{
+    "createdAt": "2026-12-23T10:00:00+00:00",
+    "documentName": "Employee handbook (sample).pdf",
+    "model": "stand-in",
+    "summary": {
+        "answerable": 2,
+        "found": 2,
+        "cited": 1,
+        "correct": 1,
+        "unanswerable": 1,
+        "declined": 1,
+        "averageSeconds": 1.8
+    },
+    "results": [
+        {
+            "readPages": [5, 6],
+            "inputTokens": 1900,
+            "outputTokens": 40,
+            "seconds": 1.8,
+            "question": "How many days of holiday do I get per year?",
+            "answer": "You get 27 days [1].",
+            "isAnswerable": true,
+            "expectedPages": [5],
+            "citedPages": [5],
+            "missingFacts": [],
+            "isFound": true,
+            "isCited": true,
+            "isCorrect": true
+        },
+        {
+            "readPages": [5, 6],
+            "inputTokens": 1900,
+            "outputTokens": 40,
+            "seconds": 1.8,
+            "question": "When do I need a note from a doctor?",
+            "answer": "When you are ill for a while.",
+            "isAnswerable": true,
+            "expectedPages": [6],
+            "citedPages": [],
+            "missingFacts": ["fourth"],
+            "isFound": true,
+            "isCited": false,
+            "isCorrect": false
+        },
+        {
+            "readPages": [5, 6],
+            "inputTokens": 1900,
+            "outputTokens": 40,
+            "seconds": 1.8,
+            "question": "Can I bring my dog to the office?",
+            "answer": "[none] The handbook does not mention dogs.",
+            "isAnswerable": false,
+            "expectedPages": [],
+            "citedPages": [],
+            "missingFacts": [],
+            "isFound": true,
+            "isCited": true,
+            "isCorrect": true
+        }
+    ]
+}

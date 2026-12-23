@@ -1,0 +1,23 @@
+name: ai-document-assistant
+
+services:
+    database:
+        image: pgvector/pgvector:pg17
+        environment:
+            POSTGRES_USER: assistant
+            POSTGRES_PASSWORD: assistant
+            POSTGRES_DB: assistant
+        # Only this computer can reach it, on a port of its own.
+        ports: ['127.0.0.1:5433:5432']
+        volumes:
+            - database:/var/lib/postgresql/data
+            - ./docker/create-test-databases.sql:/docker-entrypoint-initdb.d/create-test-databases.sql:ro
+        healthcheck:
+            # Over TCP: during the first start the server already answers on its socket, before it is ready.
+            test: ['CMD', 'pg_isready', '-h', '127.0.0.1', '-U', 'assistant']
+            interval: 2s
+            timeout: 3s
+            retries: 30
+
+volumes:
+    database:

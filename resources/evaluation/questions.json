@@ -1,0 +1,112 @@
+[
+    { "question": "How long is the probation period?", "pages": [3], "facts": [["three months", "3 months"]] },
+    {
+        "question": "How much notice do I have to give while I am still on probation?",
+        "pages": [3],
+        "facts": [["one week", "1 week"]]
+    },
+    { "question": "Can my trial period be made longer?", "pages": [3], "facts": [["two months", "2 months"]] },
+    { "question": "What happens if I send my bank account number too late?", "pages": [3], "facts": [["second"]] },
+    { "question": "How many hours is a full-time week?", "pages": [4], "facts": [["38"]] },
+    {
+        "question": "When do I have to be reachable during the day?",
+        "pages": [4],
+        "facts": [
+            ["10:00", "10 am"],
+            ["15:00", "3 pm"]
+        ]
+    },
+    {
+        "question": "I work in the workshop and did overtime on a Sunday. What am I paid?",
+        "pages": [4],
+        "facts": [["200"]]
+    },
+    {
+        "question": "At what time does the office close on Fridays in August?",
+        "pages": [4],
+        "facts": [["14:00", "2 pm", "2:00 pm"]]
+    },
+    { "question": "How many days of holiday do I get per year?", "pages": [5], "facts": [["27"]] },
+    {
+        "question": "How many leave days do I have after eleven years with the studio?",
+        "pages": [5],
+        "facts": [["30", "three extra", "3 extra"]]
+    },
+    {
+        "question": "I have 8 days of leave left in December. What happens to them?",
+        "pages": [5],
+        "facts": [
+            ["five", "5"],
+            ["31 march", "march 31"]
+        ]
+    },
+    { "question": "How many days off do I get when I get married?", "pages": [5], "facts": [["two", "2"]] },
+    {
+        "question": "When do I need a note from a doctor?",
+        "pages": [6],
+        "facts": [["fourth", "4th", "day four", "day 4"]]
+    },
+    { "question": "How much am I paid when I have been ill for three months?", "pages": [6], "facts": [["80"]] },
+    { "question": "I became ill during my holiday. Do I lose those days?", "pages": [6], "facts": [["doctor"]] },
+    {
+        "question": "How long is the leave for the parent who does not give birth?",
+        "pages": [7],
+        "facts": [["eight weeks", "8 weeks"]]
+    },
+    { "question": "My child of 9 has the flu. Can I stay at home with pay?", "pages": [7], "facts": [["ten", "10"]] },
+    {
+        "question": "I come back after the birth of my son. Can I work a bit less for a while?",
+        "pages": [7],
+        "facts": [["80"], ["90"]]
+    },
+    { "question": "How often can I work from home?", "pages": [8], "facts": [["three", "3"]] },
+    { "question": "What do I get for a desk at home, and when?", "pages": [8], "facts": [["450"], ["probation"]] },
+    { "question": "Can I work from Spain for a month?", "pages": [8], "facts": [["20"]] },
+    {
+        "question": "Is it allowed to work from Brazil for two weeks?",
+        "pages": [8],
+        "facts": [["not possible", "not allowed", "cannot", "can't", "no,"]]
+    },
+    { "question": "What may a hotel in Paris cost per night?", "pages": [9], "facts": [["190"]] },
+    { "question": "What is the hotel limit for a night in Porto?", "pages": [9], "facts": [["130"]] },
+    {
+        "question": "I drove 100 kilometres in my own car for work. How much do I get back?",
+        "pages": [9],
+        "facts": [["32", "0.32"]]
+    },
+    { "question": "How much can I spend on courses each year?", "pages": [9], "facts": [["1200"]] },
+    {
+        "question": "I left my work phone on the train. What do I do?",
+        "pages": [10],
+        "facts": [["one hour", "1 hour", "an hour"], ["security@lindenfield.example"]]
+    },
+    {
+        "question": "Can I paste customer data into any AI chatbot I like?",
+        "pages": [10],
+        "facts": [["approved", "not on that list", "not on the list"]]
+    },
+    {
+        "question": "A supplier sent me a bottle worth 80 euros. Can I keep it?",
+        "pages": [11],
+        "facts": [["50"], ["manager"]]
+    },
+    {
+        "question": "How much notice do I give when I leave after four years?",
+        "pages": [13],
+        "facts": [["one month", "1 month"]]
+    },
+    { "question": "Hoeveel dagen per week mag ik thuiswerken?", "pages": [8], "facts": [["drie", "3"]] },
+    {
+        "question": "How many leave days can I keep for next year, and by when do I send in travel receipts?",
+        "pages": [5, 9],
+        "facts": [["five", "5"], ["60"]]
+    },
+
+    { "question": "How much does the studio pay into my pension each month?", "pages": [], "facts": [] },
+    { "question": "Can I bring my dog to the office?", "pages": [], "facts": [] },
+    { "question": "What does a junior designer earn?", "pages": [], "facts": [] },
+    { "question": "Do I get a company car?", "pages": [], "facts": [] },
+    { "question": "How many paid days off do I get for my sister's wedding?", "pages": [], "facts": [] },
+    { "question": "Who is the director of Lindenfield Studio?", "pages": [], "facts": [] },
+    { "question": "Does the studio pay for a gym membership?", "pages": [], "facts": [] }
+]

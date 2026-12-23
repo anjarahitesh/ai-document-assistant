@@ -1,0 +1,50 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/geist';
+
+@theme {
+    --font-sans: 'Geist Variable', ui-sans-serif, system-ui, sans-serif;
+
+    --color-canvas: #f6f4ee;
+    --color-surface: #ffffff;
+    --color-ink: #101112;
+    --color-muted: #5a5f5b;
+    --color-line: #dedbd1;
+    --color-lime: #c7ff6b;
+    --color-good: #3c6300;
+    --color-good-soft: #eefbd6;
+    --color-danger: #b3261e;
+    --color-danger-soft: #fdeeec;
+}
+
+@layer base {
+    html {
+        background: var(--color-canvas);
+        color: var(--color-ink);
+        /* Keeps a focused field clear of the action bar at the bottom. */
+        scroll-padding-bottom: 8rem;
+        -webkit-font-smoothing: antialiased;
+    }
+
+    button:not(:disabled),
+    select:not(:disabled) {
+        cursor: pointer;
+    }
+
+    :focus-visible {
+        outline: 2px solid var(--color-ink);
+        outline-offset: 2px;
+    }
+
+    [tabindex='-1']:focus {
+        outline: none;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        *,
+        ::before,
+        ::after {
+            animation-duration: 0.01ms !important;
+            transition-duration: 0.01ms !important;
+        }
+    }
+}
