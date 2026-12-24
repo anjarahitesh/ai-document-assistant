@@ -1,6 +1,6 @@
 {
     "$schema": "https://getcomposer.org/schema.json",
-    "name": "hiteshcodes-lab/ai-document-assistant",
+    "name": "anjarahitesh/ai-document-assistant",
     "type": "project",
     "description": "Ask a PDF questions and get answers with the page they come from.",
     "keywords": [

@@ -46,7 +46,7 @@ question ─► assistant ─► searches, as often as it needs ─► passages 
 You need PHP 8.5, Composer, Node 22.18 or newer, and Docker for the database.
 
 ```bash
-git clone https://github.com/hiteshcodes-lab/ai-document-assistant.git && cd ai-document-assistant
+git clone https://github.com/anjarahitesh/ai-document-assistant.git && cd ai-document-assistant
 docker compose up -d --wait    # PostgreSQL with pgvector on port 5433
 composer setup                 # packages, .env, tables and the first build
 ```
